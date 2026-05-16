@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Openclaw — Personal AI Ordering Assistant</title>
+  <meta name="description" content="A personal AI assistant that helps me and my family place online orders via WhatsApp." />
+  <style>
+    :root {
+      --fg: #1a1a1a;
+      --muted: #666;
+      --accent: #0066cc;
+      --bg: #fafafa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--fg);
+      background: var(--bg);
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+      line-height: 1.6;
+    }
+    h1 { font-size: 2rem; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    .tagline { color: var(--muted); margin: 0 0 2.5rem; font-size: 1.05rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; letter-spacing: -0.01em; }
+    p { margin: 0 0 1rem; }
+    .card {
+      background: white;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 1rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    code {
+      background: #f0f0f0;
+      padding: 0.1em 0.4em;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Openclaw</h1>
+  <p class="tagline">A personal AI assistant that helps me and my family place online orders via WhatsApp.</p>
+
+  <h2>What it does</h2>
+  <p>
+    Openclaw is a personal-use project I'm building for my family. We send a WhatsApp message
+    describing what we want to order — groceries, food delivery, household items — and the
+    assistant drafts the order, summarises the cart with a payment link, and waits for explicit
+    confirmation before checkout.
+  </p>
+
+  <h2>Why</h2>
+  <p>
+    Online ordering is a small, repetitive task that happens many times a week across a household.
+    A focused assistant that lives where we already chat (WhatsApp) removes a lot of the small
+    friction without trying to be a general-purpose agent.
+  </p>
+
+  <div class="card">
+    <strong>This is a personal project.</strong> Openclaw is not a commercial product and is not
+    available to the general public. It runs on infrastructure I own and is used only by me and my
+    immediate family.
+  </div>
+
+  <h2>Privacy</h2>
+  <p>
+    Openclaw stores the minimum data needed to function: each user's name, default delivery
+    address, default UPI ID, and conversation history. Payment authorization is performed by the
+    user on their own device via UPI — Openclaw never stores card or banking credentials.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions about this project: <a href="mailto:abhijithkumar.iit@gmail.com">abhijithkumar.iit@gmail.com</a>
+  </p>
+
+  <footer>
+    &copy; <span id="year"></span> Openclaw — personal project, not affiliated with any company.
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
